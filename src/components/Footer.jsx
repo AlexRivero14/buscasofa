@@ -2,16 +2,15 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div>
+    <footer className='footer'>
         <h2>Miembros del equipo:</h2>
         <ul>
-            <li>Javier García</li>
-            <li>Javier López</li>
-            <li>Javier Martínez</li>
-            <li>Javier Pérez</li>
-            <li>Javier Rodríguez</li>
+            <li>Alejandro Rivero</li>
+            <li>Alberto Bacigalupe</li>
+            <li>Ivan Martinez</li>
+            <li>Juan Carlos Garcia</li>
         </ul>
-    </div>
+    </footer>
   )
 }
 
